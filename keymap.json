@@ -1,0 +1,22 @@
+[
+  {
+    "context": "Editor && extension == py",
+    "bindings": {
+      "ctrl-enter": ["task::Spawn", { "task_name": "Run Python file" }],
+      "ctrl-alt-enter": ["workspace::SendKeystrokes", "escape g g shift-v shift-g ctrl-shift-enter escape"]
+    }
+  },
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j k": "vim::NormalBefore",
+      "k j": "vim::NormalBefore"
+    }
+  },
+  {
+    "context": "Editor || Terminal",
+    "bindings": {
+      "ctrl-j": "workspace::ToggleBottomDock"
+    }
+  }
+]
